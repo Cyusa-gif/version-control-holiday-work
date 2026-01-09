@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SEZERANO ALPHA - Student Registration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Student Registration Form</h1>
+    <form id="regForm" novalidate>
+      <div class="row">
+        <label for="fullName">Full Name</label>
+        <input id="fullName" name="fullName" type="text" required />
+        <small class="error"></small>
+      </div>
+
+      <div class="row">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required />
+        <small class="error"></small>
+      </div>
+
+      <div class="row">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" minlength="6" required />
+        <small class="error"></small>
+      </div>
+
+      <div class="row">
+        <label for="course">Course</label>
+        <select id="course" name="course" required>
+          <option value="">Select a course</option>
+          <option>Web Development</option>
+          <option>Data Science</option>
+          <option>Cybersecurity</option>
+        </select>
+        <small class="error"></small>
+      </div>
+
+      <div id="dynamicFields"></div>
+
+      <div class="row actions">
+        <button id="addField" type="button">Add phone field</button>
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+
+    <section class="submissions">
+      <h2>Submitted Registrations</h2>
+      <ul id="submissionsList"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
